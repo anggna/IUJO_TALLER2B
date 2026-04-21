@@ -1,0 +1,5 @@
+C:\Users\Sonia\Desktop\taller 2B\persistencia_2b\persistencia_2b\obj\Debug\persistencia_2b.csprojResolveAssemblyReference.cache
+C:\Users\Sonia\Desktop\taller 2B\persistencia_2b\persistencia_2b\bin\Debug\persistencia_2b.exe
+C:\Users\Sonia\Desktop\taller 2B\persistencia_2b\persistencia_2b\bin\Debug\persistencia_2b.pdb
+C:\Users\Sonia\Desktop\taller 2B\persistencia_2b\persistencia_2b\obj\Debug\persistencia_2b.exe
+C:\Users\Sonia\Desktop\taller 2B\persistencia_2b\persistencia_2b\obj\Debug\persistencia_2b.pdb
